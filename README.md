@@ -2,7 +2,6 @@
 
 # Maryam Bordbar
 
-Building clean, simple things with code
 
 🟣 🩷 🟠 🔵
 
