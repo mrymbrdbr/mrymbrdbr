@@ -1,6 +1,6 @@
 <div align="center">
 
-# Maryam
+# Maryam Bordbar
 
 Building clean, simple things with code
 
